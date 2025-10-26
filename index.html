@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tombol Scroll ke Atas</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      padding: 20px;
+    }
+
+    .content {
+      height: 2500px;
+      background: linear-gradient(to bottom, #ff4b4b, #1870bd);
+    }
+
+    #btnTop {
+      display: none;
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      z-index: 100;
+      background-color: #ffe600;
+      color: rgb(253, 19, 19);
+      border: none;
+      border-radius: 50%;
+      padding: 15px;
+      font-size: 18px;
+      cursor: pointer;
+      opacity: 0.5;
+      transition: opacity 0.3s, transform 0.3s;
+    }
+
+    #btnTop:hover {
+      opacity: 1;
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+<body>
+
+  <h1>CIHUYY</h1>
+  <p>COBA SCROLL KE BAWAH COYY.</p>
+
+  <div class="content"></div>
+
+  <button id="btnTop">↑</button>
+
+  <!-- Hubungkan dengan file JS -->
+  <script src="script.js"></script>
+</body>
+</html>
